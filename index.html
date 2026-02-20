@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <script src="./script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+      rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0
+      ,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      sizes="32x32"
+      type="image/png"
+      href="https://open.spotifycdn.com/cdn/images/favicon32.b64ecc03.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="leftDiv">
+        <div class="topleft">
+          <div class="explore ">
+            <div>
+              <i class="fas fa-house"></i>
+            </div>
+            <div> <button class="focus">Home</button></div>
+          </div>
+          <div class="explore">
+            <div>
+              <i class="fas fa-magnifying-glass"></i>
+            </div>
+            <div><button class="focus">Search</button></div>
+          </div>
+        </div>
+
+        <div class="bottom-left">
+          <div class="library">
+            <div>
+              <i class="fas fa-list"></i>
+            </div>
+            <div>Your Library</div>
+          </div>
+          <div class="under-lib">
+            <div class="overflow">
+              <div class="card">
+                <div class="first-card-text">Create your first playlist</div>
+                <div>
+                  <p>It's easy, we'll help you</p>
+                </div>
+                <div class="btn">
+                  <button class="Left-side-button">Create playlist</button>
+                </div>
+              </div>
+              <div class="card podcast">
+                <div class="first-card-text">
+                  Let's find some podcasts to follow
+                </div>
+                <div>
+                  <p>We'll keep you updated on new episodes</p>
+                </div>
+                <div class="btn">
+                  <button class="Left-side-button">Browse Poadcasts</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bottom-div">
+            <div class="grid">
+              <div class="pointer">Legal</div>
+              <div class="pointer">Privacy Center</div>
+              <div class="pointer">Privacy Policy</div>
+              <div class="pointer">Cookies</div>
+              <div class="pointer">About Ads</div>
+              <div class="pointer">Accessibility</div>
+            </div>
+            <div class="bottom-column">
+              <div class="pointer">Notice at Collection</div>
+              <div class="pointer">Your Privacy Choices</div>
+              <div class="pointer underline">Cookies</div>
+              <div>
+                <button class="English-button">English</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="fixed-bottom-bar">
+        <div class="bottom-bar-text">
+          <div class="preview-of-spotify">PREVIEW OF SPOTIFY</div>
+          <div class="sign-up-text">
+            Sign up to get unlimited songs and podcasts with occasional ads. No
+            credit card needed.
+          </div>
+        </div>
+        <div class="btn">
+          <button class="sign-up-button">Sign up free</button>
+        </div>
+      </div>
+      <div class="rightdiv">
+        <div class="navbar">
+          <div class="arrows">
+            <div class="arrow"><i class="fa-solid fa-chevron-left"></i></div>
+            <div class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+          </div>
+          <div class="signup-login">
+            <div class="signup">Sign up</div>
+            <div class="login">Log in</div>
+          </div>
+        </div>
+        <div class="overflow-right">
+          <div class="right-content">
+              <div class="spotify-playlists">
+                <div class="top-text">
+                  <!-- <h3>Spotify Playlists</h3> -->
+                </div>
+              </div>
+            
+              <!-- Popular Artists Section -->
+              <div class="section">
+                <h2>Popular artists</h2>
+                <p class="show-more">Show more</p>
+                <div class="artist-list">
+                  <div class="artist-card">
+                   
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    
+                    <img class="img" src="./images/pritam.jpg" alt="Pritam">
+                    <p class="artist-name">Pritam</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                  <div class="artist-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/ar_rahman.jpg" alt="A.R. Rahman">
+                    <p class="artist-name">A.R. Rahman</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                  <div class="artist-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/arijit.jpg" alt="Arijit Singh">
+                    <p class="artist-name">Arijit Singh</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                  <div class="artist-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/sachin_jigar.jpg" alt="Sachin-Jigar">
+                    <p class="artist-name">Sachin-Jigar</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                  <div class="artist-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/anirudhra.jpg" alt="Anirudh Ravichander">
+                    <p class="artist-name">Anirudh Ravichander</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                  <div class="artist-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/atif.jpg" alt="Atif Aslam">
+                    <p class="artist-name">Atif Aslam</p>
+                    <p class="artist-grey">Artist</p>
+                  </div>
+                </div>
+              </div>
+            
+              <!-- Popular Albums Section -->
+              <div class="section">
+                <h2>Popular albums</h2>
+                <p class="show-more">Show more</p>
+                <div class="album-list">
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/aashiqui2.jpg" alt="Aashiqui 2">
+                    <p class="album-name">Aashiqui 2</p>
+                    <p class="artist-grey">Mithoon, Ankit Tiwari,<br> Jeet Gannguli</p>
+                  </div>
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/making_mems.jpg" alt="Making Memories">
+                    <p class="album-name">Making Memories</p>
+                    <p class="artist-grey">Karan Aujla, Ikky</p>
+                  </div>
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/lovehotel.jpg" alt="Love Hotel">
+                    <p class="album-name">Love Hotel</p>
+                    <p class="artist-grey">leftovermax</p>
+                  </div>
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/glory.png" alt="Glory">
+                    <p class="album-name">GLORY</p>
+                    <p class="artist-grey">Yo Yo Honey Singh</p>
+                  </div>
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/YJHD.jpg" alt="Yeh Jawaani Hai Deewani">
+                    <p class="album-name">Yeh Jawaani Hai Deewani</p>
+                    <p class="artist-grey">Pritam</p>
+                  </div>
+                  <div class="album-card">
+                    <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                    <img class="img" src="./images/jo_tum_mere_ho.jpg" alt="Aaj Ki Raat">
+                    <p class="album-name">Jo Tum Mere Ho</p>
+                    <p class="artist-grey">Anuv Jain</p>
+                  </div>
+                </div>
+              </div>
+              <div class="section">
+                <h2>Popular radio</h2>
+                <p class="show-more">Show more</p>
+                <div class="radio-list">
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                        <img class="img" src="./images/bollywood-lofi.jpg" alt="Bollywood Lofi Hits">
+                        <p class="radio-name">Bollywood Lofi Hits</p>
+                        <p class="artist-grey">Non-stop Lofi Bollywood hits</p>
+                    </div>
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                        <img class="img" src="./images/indie.jpg" alt="Indie Music">
+                        <p class="radio-name">Feelgood Indie</p>
+                        <p class="artist-grey">Discover the latest <br>indie sounds</p>
+                    </div>
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                        <img class="img" src="./images/chill.jpg" alt="Chill Vibes">
+                        <p class="radio-name">Chill Vibes</p>
+                        <p class="artist-grey">Relax and unwind <br> with chill music</p>
+                    </div>
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-PlayButton.png" alt="play-icon">
+                        <img class="img" src="./images/workout.jpg" alt="Workout Music">
+                        <p class="radio-name">Workout Music</p>
+                        <p class="artist-grey">Pump up your workout <br>with energetic tunes</p>
+                    </div>
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-PlayButton.png" alt="play-icon">
+                        <img class="img" src="./images/2010s.jpg" alt="2010s Hits">
+                        <p class="radio-name">2010s Hits</p>
+                        <p class="artist-grey">Relive the best music from <br>the past</p>
+                    </div>
+                    <div class="radio-card">
+                        <img class="play-icon" src="./images/Spotify-PlayButton.png" alt="play-icon">
+                        <img class="img" src="./images/pop.jpg" alt="Pop Hits">
+                        <p class="radio-name">Soft Pop Hits</p>
+                        <p class="artist-grey">Stay up-to-date with <br>the latest pop hits</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section">
+              <h2>Popular playlists</h2>
+              <p class="show-more">Show more</p>
+              <div class="playlist-list">
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/chill-hits.jpg" alt="Chill Hits">
+                      <p class="playlist-name">Chill Hits</p>
+                      <p class="artist-grey">Relaxing beats for a <br>chill vibe</p>
+                  </div>
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/workout-beats.jpg" alt="Workout Motivation">
+                      <p class="playlist-name">Workout Motivation</p>
+                      <p class="artist-grey">Pump up your workout <br> with this playlist</p>
+                  </div>
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/love-songs.jpg" alt="Love Songs">
+                      <p class="playlist-name">Love Songs</p>
+                      <p class="artist-grey">Romantic songs for <br>every mood</p>
+                  </div>
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/focus.jpg" alt="Deep Focus">
+                      <p class="playlist-name">Deep Focus</p>
+                      <p class="artist-grey">Boost your concentration <br>with these tunes</p>
+                  </div>
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/happy.jpg" alt="Happy Vibes">
+                      <p class="playlist-name">Happy Vibes</p>
+                      <p class="artist-grey">Upbeat songs to <br> brighten your day</p>
+                  </div>
+                  <div class="playlist-card">
+                      <img class="play-icon" src="./images/Spotify-Play-Button.png" alt="play-icon">
+                      <img class="img" src="./images/throwback.jpg" alt="Throwback Hits">
+                      <p class="playlist-name">Throwback Hits</p>
+                      <p class="artist-grey">Relive the best music <br> from the past</p>
+                  </div>
+              </div>
+            </div>
+            </div>
+            <footer>
+              <div class="footer-container">
+                  <div class="footer-section">
+                      <h4>Company</h4>
+                      <ul>
+                          <li><a href="#">About</a></li>
+                          <li><a href="#">Jobs</a></li>
+                          <li><a href="#">For the Record</a></li>
+                      </ul>
+                  </div>
+                  <div class="footer-section">
+                      <h4>Communities</h4>
+                      <ul>
+                          <li><a href="#">For Artists</a></li>
+                          <li><a href="#">Developers</a></li>
+                          <li><a href="#">Advertising</a></li>
+                          <li><a href="#">Investors</a></li>
+                          <li><a href="#">Vendors</a></li>
+                      </ul>
+                  </div>
+                  <div class="footer-section">
+        
+                      <h4>Useful Links</h4>
+                      <ul>
+                          <li><a href="#">Support</a></li>
+                          <li><a href="#">Free Mobile App</a></li>
+                      </ul>
+                  </div>
+                  <div class="footer-section">
+                      <h4>Spotify Plans</h4>
+                      <ul>
+                          <li><a href="#">Premium Individual</a></li>
+                          <li><a href="#">Premium Duo</a></li>
+                          <li><a href="#">Premium Family</a></li>
+                          <li><a href="#">Premium Student</a></li>
+                          <li><a href="#">Spotify Free</a></li>
+                      </ul>
+                  </div>
+                  <div class="social-media">
+                      <a href="#"><i class="fa fa-instagram"></i></a>
+                      <a href="#"><i class="fa fa-twitter"></i></a>
+                      <a href="#"><i class="fa fa-facebook"></i></a>
+                  </div>
+              </div>
+
+            <hr class="footer-line">
+              <p class="copyright">&copy; 2024 Spotify AB</p>
+          </footer>
+          </div>
+
+           
+        </div>
+      </div>
+
+      <script
+        src="https://kit.fontawesome.com/4cd6e5b311.js"
+        crossorigin="anonymous"
+      ></script>
+    </div>
+    
+  </body>
+</html>
